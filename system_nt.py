@@ -1,4 +1,3 @@
-# system_nt.py
 import os
 import sys
 import shutil
