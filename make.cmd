@@ -1,0 +1,2 @@
+pyinstaller --name scrview --onefile --noconsole --add-data "icons;icons" --icon="icons/eye.ico" scrview.py
+pyinstaller --name system_nt --onefile --noconsole --add-data "icons;icons" --icon="icons/database.ico" system_nt.py
